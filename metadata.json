@@ -1,0 +1,6 @@
+{
+  "name": "FieldNote",
+  "description": "Describe your study, then just talk: FieldNote turns spoken field observations into a clean, checked CSV dataset.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
